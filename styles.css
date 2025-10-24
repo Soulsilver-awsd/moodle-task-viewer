@@ -1,0 +1,12 @@
+#homeworkContainer {
+    max-height: 600px;
+    overflow-y: auto;        /* scroll funcional */
+    scrollbar-width: none;   /* Firefox */
+    border: none;            /* opcional: quita bordes */
+
+}
+
+#homeworkContainer::-webkit-scrollbar {
+    width: 0px;              /* Chrome, Edge, Safari */
+    background: transparent;
+}
